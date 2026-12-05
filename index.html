@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Species Explorer — 10 Newest Animals on Earth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1>🌿 New Species Explorer</h1>
+      <p>The 10 most recently cataloged animals on planet Earth</p>
+    </div>
+
+    <div class="controls-bar">
+      <div class="mode-switch" role="group" aria-label="Reading Level">
+        <button class="mode-btn active" id="btn-explorer" type="button">Junior Explorer</button>
+        <button class="mode-btn" id="btn-scientist" type="button">Scientist Mode</button>
+      </div>
+      <button class="sync-btn" id="btn-sync" type="button" title="Check GBIF for new species">
+        ↻ Sync Database
+      </button>
+    </div>
+  </header>
+
+  <div class="status-strip">
+    <div><span class="live-dot" id="status-dot"></span><span id="status-text">Connecting to Global Biodiversity Information Facility (GBIF)...</span></div>
+    <div id="slide-counter">1 / 10</div>
+  </div>
+
+  <main class="carousel-shell">
+    <div class="carousel-track" id="track" aria-live="polite">
+      <div class="loader">Scanning global taxonomic records for newly described animals...</div>
+    </div>
+
+    <div class="nav-controls">
+      <button class="arrow-btn" id="prev-btn" type="button" aria-label="Previous species">←</button>
+      <div class="dots" id="dots"></div>
+      <button class="arrow-btn" id="next-btn" type="button" aria-label="Next species">→</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
